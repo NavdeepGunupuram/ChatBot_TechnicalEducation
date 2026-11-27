@@ -1,0 +1,44 @@
+[
+  {
+    "id": "faq-001",
+    "language": "en",
+    "question": "What are the eligibility criteria for B.Tech admission?",
+    "keywords": ["eligibility", "b.tech", "btech", "admission", "criteria"],
+    "answer": "Eligibility for B.Tech: candidates must have passed Class XII (or equivalent) with Physics, Chemistry, and Mathematics as core subjects and a minimum aggregate as prescribed by the state admission authority. Exact cut-offs are published each year in the official admission brochure."
+  },
+  {
+    "id": "faq-002",
+    "language": "en",
+    "question": "What is the admission fee structure?",
+    "keywords": ["fee", "fees", "structure", "cost", "tuition"],
+    "answer": "The annual tuition fee is set by the state government for government colleges and by institute governing boards for private institutes. Hostel, mess, and caution deposits are separate. See the current year's official fee notification for exact amounts."
+  },
+  {
+    "id": "faq-003",
+    "language": "en",
+    "question": "Which documents are required at the time of admission?",
+    "keywords": ["documents", "required", "certificates", "verification", "list"],
+    "answer": "Typically: Class X and XII mark sheets, transfer certificate, caste/category certificate (if applicable), migration certificate, recent passport-size photographs, and the allotment letter. Document verification is mandatory before seat confirmation."
+  },
+  {
+    "id": "faq-004",
+    "language": "en",
+    "question": "How does the online seat allotment process work?",
+    "keywords": ["seat", "allotment", "counseling", "process", "choice"],
+    "answer": "Seat allotment is done through the central online counseling portal: candidates register, fill their choices of institute and branch, and are allotted a seat based on merit and preference. Allotment results are published in rounds; candidates must lock their choices before each round."
+  },
+  {
+    "id": "faq-005",
+    "language": "hi",
+    "question": "बी.टेक में प्रवेश के लिए पात्रता क्या है?",
+    "keywords": ["पात्रता", "बीटेक", "प्रवेश"],
+    "answer": "बी.टेक प्रवेश के लिए उम्मीदवार को भौतिकी, रसायन विज्ञान और गणित के साथ कक्षा बारहवीं (या समकक्ष) उत्तीर्ण होना आवश्यक है। सटीक कट-ऑफ प्रत्येक वर्ष आधिकारिक प्रवेश पुस्तिका में प्रकाशित की जाती है।"
+  },
+  {
+    "id": "faq-006",
+    "language": "te",
+    "question": "బి.టెక్ ప్రవేశానికి అర్హతలు ఏమిటి?",
+    "keywords": ["అర్హతలు", "బిటెక్", "ప్రవేశం"],
+    "answer": "బి.టెక్ ప్రవేశానికి అభ్యర్థి భౌతిక శాస్త్రం, రసాయన శాస్త్రం మరియు గణితం విషయాలతో క్లాస్ XII ఉత్తీర్ణత అవసరం. ఖచ్చితమైన కట్-ఆఫ్ ప్రతి సంవత్సరం అధికారిక ప్రవేశ బ్రోచర్లో ప్రచురించబడుతుంది."
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "web-001",
+    "language": "en",
+    "question": "What is Uplift and how does this website work?",
+    "keywords": ["uplift", "website", "platform", "pages", "dashboard", "navigation", "features", "kaizen"],
+    "answer": "Uplift is a Multilingual Technical Education Platform powered by Kaizen AI. The website includes: Dashboard (overview, daily tech tip, quick stats), Courses (browse courses, inspect course concepts/syllabus, and register/enroll), Kaizen AI Chat (multilingual tutoring with Ollama and Inception Labs models and saved chat history), Assessments (interactive quizzes with bilingual explanations), Recommendations (AI-tailored learning units), Progress & Stats (weekly study charts and skill mastery), and My Profile. You can switch languages (English, Telugu, Hindi, Tamil, Bengali, Spanish) and color themes from the top navigation bar."
+  },
+  {
+    "id": "reg-001",
+    "language": "en",
+    "question": "How do I register or enroll for a course on the website?",
+    "keywords": ["register", "registration", "enroll", "enrollment", "course", "join", "signup", "apply"],
+    "answer": "To register for a course on Uplift: 1) Open the 'Courses' page (or 'Recommendations') from the left sidebar. 2) Filter or search by topic, category, difficulty, or preferred language. 3) Click 'View Concepts & Register' on any course card to open the course syllabus and registration dialog. 4) Switch to the 'Register / Enroll' tab in the dialog, choose your preferred learning language and learning goal, and click 'Confirm Course Registration'. Once registered, you can track concept completion, mark lessons done, and click 'Ask Kaizen about this concept' for contextual AI tutoring."
+  },
+  {
+    "id": "reg-002",
+    "language": "te",
+    "question": "కోర్సులో ఎలా రిజిస్టర్ లేదా ఎన్‌రోల్ అవ్వాలి?",
+    "keywords": ["రిజిస్టర్", "ఎన్‌రోల్", "కోర్సు", "నమోదు", "register", "enroll", "course"],
+    "answer": "Uplift వెబ్‌సైట్‌లో కోర్సులో రిజిస్టర్ అవ్వడానికి: 1) ఎడమ వైపు సైడ్‌బార్ నుండి 'Courses' (లేదా 'Recommendations') పేజీని తెరవండి. 2) మీకు కావలసిన కోర్సు కార్డుపై 'View Concepts & Register' బటన్ క్లిక్ చేయండి. 3) డైలాగ్‌లో 'Register / Enroll' ట్యాబ్‌ను ఎంచుకుని, మీ భాషను మరియు లక్ష్యాన్ని సెట్ చేసి 'Confirm Course Registration' పై క్లిక్ చేయండి. రిజిస్టర్ అయిన తర్వాత మీరు ప్రతి కాన్సెప్ట్ ప్రోగ్రెస్‌ను ట్రాక్ చేయవచ్చు మరియు 'Ask Kaizen' ద్వారా సందేహాలు అడగవచ్చు."
+  },
+  {
+    "id": "reg-003",
+    "language": "hi",
+    "question": "वेबसाइट पर कोर्स के लिए रजिस्टर या एनरोल कैसे करें?",
+    "keywords": ["रजिस्टर", "एनरोल", "कोर्स", "पंजीकरण", "register", "enroll", "course"],
+    "answer": "Uplift वेबसाइट पर कोर्स में रजिस्टर करने के लिए: 1) बाईं ओर साइडबार से 'Courses' (या 'Recommendations') पेज खोलें। 2) अपने पसंदीदा कोर्स कार्ड पर 'View Concepts & Register' पर क्लिक करें। 3) डायलॉग में 'Register / Enroll' टैब चुनें, अपनी पसंदीदा भाषा चुनें और 'Confirm Course Registration' पर क्लिक करें। रजिस्ट्रेशन के बाद आप कोर्स के कॉन्सेप्ट्स पूरा कर सकते हैं और सीधे Kaizen AI से प्रश्न पूछ सकते हैं।"
+  },
+  {
+    "id": "course-001",
+    "language": "en",
+    "question": "What courses and concepts are available on EduBot?",
+    "keywords": ["courses", "concepts", "syllabus", "modules", "available", "catalog", "curriculum", "20", "edubot"],
+    "answer": "EduBot offers 20 technical education courses (80 structured concepts) across 6 tracks: Algorithms & Data Structures (Dynamic Programming, Graph Algorithms, Trees & Heaps), Database Systems (Indexing & B-Trees, SQL Optimization & ACID), AI & Machine Learning (Transformers & Attention, Supervised Learning, Multilingual NLP & RAG, Deep Learning & CNNs), Cloud & DevOps (Docker, Kubernetes, Distributed Systems), Core Systems (Operating Systems, Computer Networks, RISC-V Architecture, Compiler Design), Security & Web (Cybersecurity & Cryptography, Full-Stack React & FastAPI), and Electronics & Math (Embedded Systems & IoT, Discrete Math & Linear Algebra)."
+  }
+]

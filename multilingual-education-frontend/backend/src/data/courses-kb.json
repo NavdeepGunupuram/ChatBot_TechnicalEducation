@@ -1,0 +1,142 @@
+[
+  {
+    "id": "course-cs-dp",
+    "language": "en",
+    "question": "Dynamic Programming (CS-DP-201): memoization, tabulation, knapsack, LCS, DAG DP",
+    "keywords": ["dynamic programming", "dp", "memoization", "tabulation", "knapsack", "lcs", "bitmask", "overlapping subproblems", "optimal substructure"],
+    "answer": "Course CS-DP-201 (Dynamic Programming in Telugu & English) covers Overlapping Subproblems & Optimal Substructure, Top-Down Memoization vs Bottom-Up Tabulation, 0/1 Knapsack & Longest Common Subsequence (LCS), and Bitmask & DAG Dynamic Programming."
+  },
+  {
+    "id": "course-cs-gr",
+    "language": "en",
+    "question": "Graph Algorithms (CS-GR-204): BFS, DFS, Dijkstra, Bellman-Ford, Kruskal, Prim, SCC, max flow",
+    "keywords": ["graph", "graphs", "bfs", "dfs", "topological", "dijkstra", "bellman-ford", "kruskal", "prim", "mst", "spanning tree", "tarjan", "kosaraju", "shortest path"],
+    "answer": "Course CS-GR-204 (Graph Algorithms & Shortest Path Systems) covers BFS, DFS & Topological Sorting, Dijkstra & Bellman-Ford Shortest Paths, Minimum Spanning Trees (Kruskal & Prim with DSU), and Strongly Connected Components & Max Flow."
+  },
+  {
+    "id": "course-cs-tr",
+    "language": "en",
+    "question": "Trees & Heaps (CS-TR-202): BST, AVL, Red-Black trees, binary heaps, Tries, Segment Trees",
+    "keywords": ["tree", "trees", "bst", "binary search tree", "avl", "red-black", "heap", "priority queue", "trie", "segment tree", "traversal"],
+    "answer": "Course CS-TR-202 (Trees, Heaps & Balanced Search Structures) covers Binary Search Trees & Traversals, AVL & Red-Black Self-Balancing Trees, Priority Queues & Binary Heaps, and Tries & Segment Trees."
+  },
+  {
+    "id": "course-db-idx",
+    "language": "en",
+    "question": "Database Indexing & B-Trees (DB-IDX-304): B+Tree, clustered vs non-clustered, composite index, EXPLAIN ANALYZE",
+    "keywords": ["database", "indexing", "index", "b-tree", "btree", "b+tree", "clustered", "covering index", "leftmost prefix", "explain analyze", "postgresql"],
+    "answer": "Course DB-IDX-304 (Relational Database Indexing & B-Trees) covers B-Tree & B+Tree Storage Internals, Clustered vs Non-Clustered Indexes, Composite Indexes & Leftmost Prefix Rule, and Reading EXPLAIN ANALYZE Plans."
+  },
+  {
+    "id": "course-db-trn",
+    "language": "en",
+    "question": "SQL Optimization & Transactions (DB-TRN-308): 1NF 2NF 3NF BCNF, ACID, WAL, MVCC, isolation levels",
+    "keywords": ["sql", "acid", "mvcc", "transaction", "transactions", "isolation", "wal", "normalization", "1nf", "2nf", "3nf", "bcnf", "sargable", "join"],
+    "answer": "Course DB-TRN-308 (SQL Query Optimization & ACID Transactions) covers Normal Forms (1NF–BCNF), ACID Properties & Write-Ahead Logging (WAL), Isolation Levels & MVCC Snapshots, and Query Rewriting & Join Optimization."
+  },
+  {
+    "id": "course-ai-trn",
+    "language": "en",
+    "question": "Transformers & Attention (AI-TRN-402): tokenization, self-attention Q K V, multi-head attention, RoPE, KV-cache",
+    "keywords": ["transformer", "transformers", "attention", "self-attention", "multi-head", "positional encoding", "rope", "kv-cache", "tokenization", "llm"],
+    "answer": "Course AI-TRN-402 (Transformers & Attention Mechanism Demystified) covers Multilingual Tokenization & Embeddings, Scaled Dot-Product Self-Attention (Q, K, V), Multi-Head Attention & Positional Encoding, and KV-Cache & Autoregressive Decoding."
+  },
+  {
+    "id": "course-ai-fnd",
+    "language": "en",
+    "question": "Supervised Learning (AI-FND-301): linear regression, logistic regression, bias-variance, decision trees, XGBoost",
+    "keywords": ["supervised learning", "regression", "logistic", "gradient descent", "bias-variance", "cross-validation", "decision tree", "gini", "entropy", "random forest", "xgboost"],
+    "answer": "Course AI-FND-301 (Supervised Learning, Regression & Decision Trees) covers Linear & Logistic Regression with Gradient Descent, Bias-Variance Trade-off & Cross-Validation, Decision Trees (Gini & Entropy), and Random Forests & Gradient Boosting."
+  },
+  {
+    "id": "course-ai-nlp",
+    "language": "en",
+    "question": "Multilingual NLP & RAG (AI-NLP-405): chunking, embeddings, BM25 hybrid retrieval, grounding, evaluation",
+    "keywords": ["nlp", "rag", "retrieval", "embeddings", "bm25", "vector search", "hnsw", "chunking", "hallucination", "citations", "multilingual"],
+    "answer": "Course AI-NLP-405 (Multilingual NLP, Embeddings & RAG Systems) covers Document Chunking & Multilingual Embeddings, Hybrid BM25 + Dense Vector Retrieval, Grounding & Hallucination Guards, and RAG Evaluation."
+  },
+  {
+    "id": "course-ai-dl",
+    "language": "en",
+    "question": "Deep Learning & CNNs (AI-DL-305): activations, backpropagation, chain rule, convolution, ResNet",
+    "keywords": ["neural network", "neural networks", "deep learning", "backpropagation", "relu", "gelu", "cnn", "convolution", "pooling", "resnet", "skip connection", "pytorch"],
+    "answer": "Course AI-DL-305 (Neural Networks, CNNs & Backpropagation) covers Perceptrons & Activations, Backpropagation via Computational Graphs, Convolutional Layers & Pooling, and Skip Connections & ResNet Architectures."
+  },
+  {
+    "id": "course-cld-dck",
+    "language": "en",
+    "question": "Docker & Containers (CLD-DCK-105): containers vs VMs, multi-stage Dockerfile, bridge network, volumes, Compose",
+    "keywords": ["docker", "container", "containers", "dockerfile", "multi-stage", "compose", "volume", "bridge network", "microservice"],
+    "answer": "Course CLD-DCK-105 (Docker & Containerization for Microservices) covers Containers vs VMs & Image Layer Caching, Multi-Stage Dockerfiles & Security, Bridge Networking & Persistent Volumes, and Docker Compose."
+  },
+  {
+    "id": "course-cld-k8s",
+    "language": "en",
+    "question": "Kubernetes (CLD-K8S-310): pods, deployments, probes, services, ingress, HPA autoscaling, RBAC",
+    "keywords": ["kubernetes", "k8s", "pod", "pods", "deployment", "readiness", "liveness", "ingress", "clusterip", "hpa", "autoscaling", "configmap"],
+    "answer": "Course CLD-K8S-310 (Kubernetes & Cloud-Native Orchestration) covers Cluster Architecture & Pods, Deployments & Probes, Services & Ingress Routing, and HPA Autoscaling, ConfigMaps & Secrets."
+  },
+  {
+    "id": "course-cld-sys",
+    "language": "en",
+    "question": "Distributed Systems (CLD-SYS-401): CAP theorem, PACELC, consistent hashing, Raft consensus, idempotency",
+    "keywords": ["distributed", "cap theorem", "pacelc", "linearizability", "eventual consistency", "consistent hashing", "sharding", "raft", "consensus", "idempotency", "circuit breaker"],
+    "answer": "Course CLD-SYS-401 (Distributed Systems & Consensus Protocols) covers CAP/PACELC & Consistency Models, Sharding & Consistent Hashing Rings, Raft Consensus & Leader Election, and Idempotency & Circuit Breakers."
+  },
+  {
+    "id": "course-sys-os",
+    "language": "en",
+    "question": "Operating Systems (SYS-OS-205): processes, threads, CPU scheduling, mutex, semaphore, deadlock, virtual memory TLB",
+    "keywords": ["operating system", "operating systems", "process", "thread", "scheduling", "mlfq", "mutex", "semaphore", "deadlock", "coffman", "banker", "virtual memory", "paging", "tlb"],
+    "answer": "Course SYS-OS-205 (Operating Systems: Processes, Threads & Deadlocks) covers Processes, Threads & CPU Scheduling, Mutexes & Semaphores, Deadlocks & Banker's Algorithm, and Virtual Memory, Paging & TLB."
+  },
+  {
+    "id": "course-sys-net",
+    "language": "en",
+    "question": "Computer Networks (SYS-NET-208): OSI, DNS, TCP 3-way handshake, congestion control, CIDR, OSPF, BGP, TLS 1.3, QUIC",
+    "keywords": ["network", "networks", "osi", "dns", "tcp", "udp", "handshake", "congestion", "subnetting", "cidr", "ospf", "bgp", "tls", "http", "quic"],
+    "answer": "Course SYS-NET-208 (Computer Networks: TCP/IP, HTTP & Routing) covers OSI vs TCP/IP & DNS Resolution, TCP 3-Way Handshake & Congestion Control, IP Subnetting/CIDR & Routing, and TLS 1.3 & HTTP/3 QUIC."
+  },
+  {
+    "id": "course-sys-coa",
+    "language": "en",
+    "question": "Computer Organization & RISC-V (SYS-COA-203): ISA, 5-stage pipeline, hazards, CPU cache L1 L2 L3, superscalar SIMD",
+    "keywords": ["risc-v", "riscv", "isa", "pipeline", "pipelining", "hazard", "forwarding", "cache", "l1", "l2", "superscalar", "simd", "computer organization"],
+    "answer": "Course SYS-COA-203 (Computer Organization & RISC-V Architecture) covers ISA Design & RISC-V Registers, 5-Stage Instruction Pipeline & Hazards, CPU Cache Hierarchy, and Superscalar Execution & SIMD."
+  },
+  {
+    "id": "course-sys-cmp",
+    "language": "en",
+    "question": "Compiler Design (SYS-CMP-312): lexical analysis DFA, LL LR parsing, AST, semantic analysis, SSA IR, register allocation",
+    "keywords": ["compiler", "compilers", "lexer", "lexical", "nfa", "dfa", "grammar", "ll", "lr", "parser", "ast", "semantic", "ssa", "llvm", "register allocation"],
+    "answer": "Course SYS-CMP-312 (Compiler Design: Lexing, Parsing & Code Generation) covers Lexical Analysis & Finite Automata, Context-Free Grammars & LL/LR Parsing, Semantic Analysis & Type Checking, and SSA IR & Register Allocation."
+  },
+  {
+    "id": "course-sec-web",
+    "language": "en",
+    "question": "Cybersecurity & Cryptography (SEC-WEB-302): AES, RSA, ECC, OAuth 2.1, JWT, XSS, CSRF, SQLi, STRIDE",
+    "keywords": ["security", "cybersecurity", "cryptography", "aes", "rsa", "ecc", "oauth", "jwt", "xss", "csrf", "sql injection", "stride", "owasp", "zero-trust"],
+    "answer": "Course SEC-WEB-302 (Cybersecurity, Cryptography & Web Defense) covers AES/RSA/ECC & Hashing, Authentication & OAuth 2.1/JWT, Defending Against XSS/CSRF/SQLi, and Zero-Trust APIs & STRIDE Threat Modeling."
+  },
+  {
+    "id": "course-web-fs",
+    "language": "en",
+    "question": "Full-Stack Web Engineering (WEB-FS-210): semantic HTML, dialog, React hooks, FastAPI streaming, Vite proxy",
+    "keywords": ["react", "fastapi", "full-stack", "fullstack", "html", "css", "dialog", "hooks", "pydantic", "streaming", "vite", "eslint"],
+    "answer": "Course WEB-FS-210 (Full-Stack Web Engineering with React & FastAPI) covers Semantic HTML & Accessibility, React State & Routing, FastAPI Schemas & Streaming APIs, and Testing & Vite Production Deployment."
+  },
+  {
+    "id": "course-emb-iot",
+    "language": "en",
+    "question": "Embedded Systems & IoT (EMB-IOT-215): GPIO, ISR interrupts, PWM, UART, SPI, I2C, FreeRTOS, MQTT",
+    "keywords": ["embedded", "iot", "microcontroller", "gpio", "interrupt", "isr", "pwm", "uart", "spi", "i2c", "freertos", "rtos", "mqtt", "esp32"],
+    "answer": "Course EMB-IOT-215 (Embedded Systems, Microcontrollers & IoT) covers GPIO, Interrupts & PWM, UART/SPI/I2C Serial Protocols, FreeRTOS Tasks & Queues, and MQTT Telemetry & Edge-to-Cloud IoT."
+  },
+  {
+    "id": "course-mth-cs",
+    "language": "en",
+    "question": "Discrete Math, Probability & Linear Algebra (MTH-CS-102): induction, combinatorics, pigeonhole, Bayes, eigenvalues SVD",
+    "keywords": ["discrete math", "logic", "induction", "combinatorics", "pigeonhole", "probability", "bayes", "expectation", "linear algebra", "matrix", "eigenvalue", "svd", "pca"],
+    "answer": "Course MTH-CS-102 (Discrete Math, Probability & Linear Algebra for CS) covers Propositional Logic & Induction, Sets & Combinatorics, Probability & Bayes' Theorem, and Vectors, Matrices, Eigenvalues & SVD."
+  }
+]
